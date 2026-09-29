@@ -1,4 +1,4 @@
-# Peptide–DNA Conjugates for Formation of Lipid Nanodiscs
+# Peptide-DNA Conjugates for Formation of Lipid Nanodiscs(doi: https://doi.org/10.64898/2026.05.14.725262)
 
 Scripts for building, validating, and analyzing peptide–DNA nanodisc systems in MD simulations.
 
